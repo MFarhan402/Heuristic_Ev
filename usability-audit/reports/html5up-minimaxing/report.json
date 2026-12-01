@@ -1,0 +1,471 @@
+{
+  "template": "html5up-minimaxing",
+  "generatedAt": "2026-12-01T13:05:06.432Z",
+  "viewports": [
+    "desktop (1356x690)",
+    "mobile (390x844)"
+  ],
+  "inventory": [
+    {
+      "file": "index.html",
+      "title": "Minimaxing by HTML5 UP",
+      "htmlLang": null,
+      "metaRefresh": null,
+      "counts": {
+        "menus": 1,
+        "slideContainers": 0,
+        "popupsAndDialogs": 0,
+        "timersAndClocks": 0,
+        "forms": 0,
+        "links": 49,
+        "images": 6
+      }
+    },
+    {
+      "file": "onecolumn.html",
+      "title": "One Column - Minimaxing by HTML5 UP",
+      "htmlLang": null,
+      "metaRefresh": null,
+      "counts": {
+        "menus": 1,
+        "slideContainers": 0,
+        "popupsAndDialogs": 0,
+        "timersAndClocks": 0,
+        "forms": 0,
+        "links": 28,
+        "images": 0
+      }
+    },
+    {
+      "file": "threecolumn.html",
+      "title": "Three Column - Minimaxing by HTML5 UP",
+      "htmlLang": null,
+      "metaRefresh": null,
+      "counts": {
+        "menus": 1,
+        "slideContainers": 0,
+        "popupsAndDialogs": 0,
+        "timersAndClocks": 0,
+        "forms": 0,
+        "links": 42,
+        "images": 2
+      }
+    },
+    {
+      "file": "twocolumn1.html",
+      "title": "Two Column 1 - Minimaxing by HTML5 UP",
+      "htmlLang": null,
+      "metaRefresh": null,
+      "counts": {
+        "menus": 1,
+        "slideContainers": 0,
+        "popupsAndDialogs": 0,
+        "timersAndClocks": 0,
+        "forms": 0,
+        "links": 40,
+        "images": 2
+      }
+    },
+    {
+      "file": "twocolumn2.html",
+      "title": "Two Column 2 - Minimaxing by HTML5 UP",
+      "htmlLang": null,
+      "metaRefresh": null,
+      "counts": {
+        "menus": 1,
+        "slideContainers": 0,
+        "popupsAndDialogs": 0,
+        "timersAndClocks": 0,
+        "forms": 0,
+        "links": 40,
+        "images": 2
+      }
+    }
+  ],
+  "checks": [
+    {
+      "heuristicId": "H1",
+      "heuristic": "H1: Visibility of System Status",
+      "checkId": "H1-aria-live",
+      "title": "Live status announcements (aria-live)",
+      "status": "info",
+      "severity": "minor",
+      "evidence": "No dynamic carousel or form widgets detected; 0 aria-live regions present.",
+      "recommendation": "Add aria-live=\"polite\" if dynamic status updates are introduced."
+    },
+    {
+      "heuristicId": "H1",
+      "heuristic": "H1: Visibility of System Status",
+      "checkId": "H1-slide-indicator",
+      "title": "Slide position indicator",
+      "status": "info",
+      "severity": "minor",
+      "evidence": "No multi-slide carousel detected on index.html.",
+      "recommendation": "N/A for non-slideshow pages."
+    },
+    {
+      "heuristicId": "H1",
+      "heuristic": "H1: Visibility of System Status",
+      "checkId": "H1-aria-current",
+      "title": "Current location marked with aria-current",
+      "status": "warn",
+      "severity": "minor",
+      "evidence": "Found 0 [aria-current] attribute(s); CSS .active nav items: 0.",
+      "recommendation": "Set aria-current=\"page\" on active navigation links and aria-current=\"true\" on the active slide indicator."
+    },
+    {
+      "heuristicId": "H2",
+      "heuristic": "H2: Match Between System and the Real World",
+      "checkId": "H2-html-lang",
+      "title": "Valid <html lang> attribute on all pages",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "Missing <html lang> on: index.html, onecolumn.html, threecolumn.html, twocolumn1.html, twocolumn2.html.",
+      "recommendation": "Add lang=\"en\" (or the appropriate BCP-47 language tag) to the <html> element of every HTML page."
+    },
+    {
+      "heuristicId": "H2",
+      "heuristic": "H2: Match Between System and the Real World",
+      "checkId": "H2-plain-language",
+      "title": "Plain-language labels, real copy, and descriptive titles",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "Lorem/placeholder copy: true; symbol-only unlabeled controls: 0; generic/empty titles: none.",
+      "recommendation": "Replace placeholder Latin copy with domain text, give every page a descriptive <title>, and clarify symbol-only controls."
+    },
+    {
+      "heuristicId": "H3",
+      "heuristic": "H3: User Control and Freedom",
+      "checkId": "H3-esc-close",
+      "title": "Escape key dismisses opened menus / modals",
+      "status": "info",
+      "severity": "minor",
+      "evidence": "No interactive drawer or modal trigger detected at tested viewports.",
+      "recommendation": "Ensure any future overlays support Escape key dismissal."
+    },
+    {
+      "heuristicId": "H3",
+      "heuristic": "H3: User Control and Freedom",
+      "checkId": "H3-meta-refresh",
+      "title": "No forced <meta http-equiv=\"refresh\"> auto-redirects",
+      "status": "pass",
+      "severity": "critical",
+      "evidence": "Zero pages contain <meta http-equiv=\"refresh\">.",
+      "recommendation": "Remove <meta http-equiv=\"refresh\"> immediate redirects or replace with user-initiated links and clear context."
+    },
+    {
+      "heuristicId": "H3",
+      "heuristic": "H3: User Control and Freedom",
+      "checkId": "H3-prev-back",
+      "title": "Previous / Back navigation on multi-page flows",
+      "status": "pass",
+      "severity": "minor",
+      "evidence": "HTML pages in template: index.html, onecolumn.html, threecolumn.html, twocolumn1.html, twocolumn2.html.",
+      "recommendation": "Ensure all subpages keep clear navigation links back to the home page."
+    },
+    {
+      "heuristicId": "H4",
+      "heuristic": "H4: Consistency and Standards",
+      "checkId": "H4-color-contrast",
+      "title": "WCAG AA color contrast (>= 4.5:1 normal, >= 3.0:1 large)",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "12 low-contrast element(s), e.g. <a> \"AJ\" (3.41:1 < 4.5:1, rgb(93,147,162) on rgb(255,255,255)); <a> \"HTML5 UP\" (1.97:1 < 4.5:1, rgb(166,168,143) on rgb(227,233,220)); <p> \"Varius nibh. Suspendisse vitae magn\" (3.37:1 < 4.5:1, rgb(135,142,131) on rgb(255,255,255)); <p> \"Vitae magna eget odio amet mollis j\" (3.37:1 < 4.5:1, rgb(135,142,131) on rgb(255,255,255)).",
+      "recommendation": "Darken light foreground text or increase background contrast so normal text reaches >= 4.5:1 and large text >= 3.0:1."
+    },
+    {
+      "heuristicId": "H4",
+      "heuristic": "H4: Consistency and Standards",
+      "checkId": "H4-dead-links",
+      "title": "No dead href=\"#\" / empty links or broken anchors",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "Found 34 dead href=\"#\"/\"#!\" link(s) out of 44 visible links (e.g. \"Sed neque nisi consequat\", \"Dapibus sed mattis blandit\", \"Quis accumsan lorem\", \"Suspendisse varius ipsum\", \"Eget et amet consequat\") and 0 broken #anchor(s).",
+      "recommendation": "Replace placeholder href=\"#\"/\"#!\" links with real routes/sections or semantic <button> elements if they trigger in-page actions."
+    },
+    {
+      "heuristicId": "H4",
+      "heuristic": "H4: Consistency and Standards",
+      "checkId": "H4-link-vs-button",
+      "title": "Consistent link (<a>) vs action button (<button>) semantics",
+      "status": "warn",
+      "severity": "minor",
+      "evidence": "2 mismatch(es): <a href=\"#\"> styled/acting as button (\"continue reading\"); <a href=\"#\"> styled/acting as button (\"oh, please continue ....\").",
+      "recommendation": "Use native <button type=\"button\"> for UI controls (carousel dots, zoom pips, toggles, FAQ triggers) and <a> only for navigation."
+    },
+    {
+      "heuristicId": "H5",
+      "heuristic": "H5: Error Prevention",
+      "checkId": "H5-duplicate-menu",
+      "title": "No duplicate or vague entries in visible navigation menus",
+      "status": "pass",
+      "severity": "minor",
+      "evidence": "Desktop visible nav items: 5; duplicates: none; vague labels: none.",
+      "recommendation": "Keep visible menu labels unique, concise, and descriptive of their destination."
+    },
+    {
+      "heuristicId": "H5",
+      "heuristic": "H5: Error Prevention",
+      "checkId": "H5-form-inputs",
+      "title": "Form input types and required validation",
+      "status": "info",
+      "severity": "minor",
+      "evidence": "No visible form inputs found on index.html.",
+      "recommendation": "When adding forms, include explicit <label>, semantic input types, and required validation."
+    },
+    {
+      "heuristicId": "H6",
+      "heuristic": "H6: Recognition Rather Than Recall",
+      "checkId": "H6-control-labels",
+      "title": "Every visible interactive control has visible text or aria-label",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "2 unlabeled control(s): <a>, <a.toggle>.",
+      "recommendation": "Add visible text or descriptive aria-label attributes (e.g. \"Go to slide 1\", \"Zoom level 3\") to all icon-only controls and indicators."
+    },
+    {
+      "heuristicId": "H7",
+      "heuristic": "H7: Flexibility and Efficiency of Use",
+      "checkId": "H7-keyboard-shortcuts",
+      "title": "Keyboard navigation & visible focus indicator",
+      "status": "pass",
+      "severity": "minor",
+      "evidence": "Tab focus tested: true; visible focus outline/ring: true; mobile overflow: false.",
+      "recommendation": "Preserve clear :focus-visible styles and keyboard shortcuts where appropriate."
+    },
+    {
+      "heuristicId": "H7",
+      "heuristic": "H7: Flexibility and Efficiency of Use",
+      "checkId": "H7-skip-links",
+      "title": "Skip-to-content link for keyboard efficiency",
+      "status": "warn",
+      "severity": "minor",
+      "evidence": "Skip link detected near top of DOM: false.",
+      "recommendation": "Add a visually hidden \"Skip to main content\" link as the first focusable element in <body>."
+    },
+    {
+      "heuristicId": "H7",
+      "heuristic": "H7: Flexibility and Efficiency of Use",
+      "checkId": "H7-touch-targets",
+      "title": "Mobile touch targets >= 44x44px",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "33 undersized target(s) on 390x844: \"Sed neque nisi consequat\" (137x19px), \"Dapibus sed mattis blandit\" (145x19px), \"Quis accumsan lorem\" (116x19px), \"Suspendisse varius ipsum\" (137x19px), \"Eget et amet consequat\" (128x19px).",
+      "recommendation": "Increase hit area / padding of mobile buttons, dots, and nav links to at least 44x44px."
+    },
+    {
+      "heuristicId": "H8",
+      "heuristic": "H8: Aesthetic and Minimalist Design",
+      "checkId": "H8-heading-hierarchy",
+      "title": "Clean heading hierarchy (single H1, no skipped levels)",
+      "status": "warn",
+      "severity": "minor",
+      "evidence": "H1 count=1, emptyHeadings=0, skippedLevels=h2 -> h4 (\"Jane Anderson\").",
+      "recommendation": "Use exactly one <h1> per page and nest headings sequentially (h1 -> h2 -> h3) without skipping levels."
+    },
+    {
+      "heuristicId": "H8",
+      "heuristic": "H8: Aesthetic and Minimalist Design",
+      "checkId": "H8-text-density",
+      "title": "Balanced visible text density",
+      "status": "pass",
+      "severity": "minor",
+      "evidence": "Visible word count on index.html: 513 words; longest paragraph: 85 words.",
+      "recommendation": "Keep copy scannable with concise paragraphs (< 80 words) and clear visual hierarchy."
+    },
+    {
+      "heuristicId": "H8",
+      "heuristic": "H8: Aesthetic and Minimalist Design",
+      "checkId": "H8-broken-images",
+      "title": "All visible images load cleanly (no broken images)",
+      "status": "pass",
+      "severity": "critical",
+      "evidence": "All 6 <img> element(s) loaded cleanly (naturalWidth > 0).",
+      "recommendation": "Fix broken image paths or bundle local fallback assets instead of unreliable external URLs."
+    },
+    {
+      "heuristicId": "H8",
+      "heuristic": "H8: Aesthetic and Minimalist Design",
+      "checkId": "H8-missing-alt",
+      "title": "Descriptive alt attributes on images",
+      "status": "fail",
+      "severity": "major",
+      "evidence": "Total images: 6; missing alt: 0; generic/empty content alt: 4 (images/pic3.jpg (empty alt=\"\" on large 178x128 image), images/pic4.jpg (empty alt=\"\" on large 178x128 image), images/pic5.jpg (empty alt=\"\" on large 178x128 image)).",
+      "recommendation": "Provide concise, meaningful alt text describing each content image (use alt=\"\" only for purely decorative images)."
+    },
+    {
+      "heuristicId": "H9",
+      "heuristic": "H9: Help Users Recognize, Diagnose, and Recover from Errors",
+      "checkId": "H9-console-errors",
+      "title": "Zero runtime console or uncaught page errors",
+      "status": "pass",
+      "severity": "critical",
+      "evidence": "0 console.error messages and 0 uncaught pageerror exceptions across desktop and mobile.",
+      "recommendation": "Resolve all JavaScript runtime errors and console warnings before deployment."
+    },
+    {
+      "heuristicId": "H9",
+      "heuristic": "H9: Help Users Recognize, Diagnose, and Recover from Errors",
+      "checkId": "H9-failed-requests",
+      "title": "Zero failed network / asset requests",
+      "status": "pass",
+      "severity": "minor",
+      "evidence": "Local failed/4xx-5xx requests: 0; external CDN failed requests: 0.",
+      "recommendation": "Ensure every local asset returns HTTP 200 and external dependencies degrade gracefully."
+    },
+    {
+      "heuristicId": "H9",
+      "heuristic": "H9: Help Users Recognize, Diagnose, and Recover from Errors",
+      "checkId": "H9-helpful-messages",
+      "title": "Helpful error recovery and actionable states",
+      "status": "warn",
+      "severity": "minor",
+      "evidence": "34 dead CTA/nav link(s) give no error or destination feedback when clicked.",
+      "recommendation": "Provide clear inline validation messages on forms and ensure interactive buttons either perform an action or display helpful status."
+    },
+    {
+      "heuristicId": "H10",
+      "heuristic": "H10: Help and Documentation",
+      "checkId": "H10-help-hints",
+      "title": "Visible help / FAQ / documentation or shortcut hints",
+      "status": "fail",
+      "severity": "minor",
+      "evidence": "Help/FAQ section: false; working help links: 0 (total help-labeled links: 0); keyboard/gesture hints visible: false.",
+      "recommendation": "Provide working Help/FAQ/Documentation destinations and subtle keyboard/navigation hints (e.g. \"Use Arrow keys or swipe\") near interactive widgets."
+    }
+  ],
+  "screenshots": [
+    "screenshots/desktop-index-html.png",
+    "screenshots/desktop-onecolumn-html.png",
+    "screenshots/desktop-threecolumn-html.png",
+    "screenshots/desktop-twocolumn1-html.png",
+    "screenshots/desktop-twocolumn2-html.png",
+    "screenshots/mobile-index-html.png",
+    "screenshots/mobile-onecolumn-html.png",
+    "screenshots/mobile-threecolumn-html.png",
+    "screenshots/mobile-twocolumn1-html.png",
+    "screenshots/mobile-twocolumn2-html.png"
+  ],
+  "scoring": {
+    "overallScore": 49,
+    "label": "Poor",
+    "counts": {
+      "pass": 8,
+      "warn": 5,
+      "fail": 8,
+      "info": 4
+    },
+    "perHeuristic": {
+      "H1": {
+        "id": "H1",
+        "name": "Visibility of System Status",
+        "pass": 0,
+        "warn": 1,
+        "fail": 0,
+        "info": 2,
+        "earned": 0.5,
+        "total": 1,
+        "score": 50
+      },
+      "H2": {
+        "id": "H2",
+        "name": "Match Between System and the Real World",
+        "pass": 0,
+        "warn": 0,
+        "fail": 2,
+        "info": 0,
+        "earned": 0,
+        "total": 4,
+        "score": 0
+      },
+      "H3": {
+        "id": "H3",
+        "name": "User Control and Freedom",
+        "pass": 2,
+        "warn": 0,
+        "fail": 0,
+        "info": 1,
+        "earned": 4,
+        "total": 4,
+        "score": 100
+      },
+      "H4": {
+        "id": "H4",
+        "name": "Consistency and Standards",
+        "pass": 0,
+        "warn": 1,
+        "fail": 2,
+        "info": 0,
+        "earned": 0.5,
+        "total": 5,
+        "score": 10
+      },
+      "H5": {
+        "id": "H5",
+        "name": "Error Prevention",
+        "pass": 1,
+        "warn": 0,
+        "fail": 0,
+        "info": 1,
+        "earned": 1,
+        "total": 1,
+        "score": 100
+      },
+      "H6": {
+        "id": "H6",
+        "name": "Recognition Rather Than Recall",
+        "pass": 0,
+        "warn": 0,
+        "fail": 1,
+        "info": 0,
+        "earned": 0,
+        "total": 2,
+        "score": 0
+      },
+      "H7": {
+        "id": "H7",
+        "name": "Flexibility and Efficiency of Use",
+        "pass": 1,
+        "warn": 1,
+        "fail": 1,
+        "info": 0,
+        "earned": 1.5,
+        "total": 4,
+        "score": 38
+      },
+      "H8": {
+        "id": "H8",
+        "name": "Aesthetic and Minimalist Design",
+        "pass": 2,
+        "warn": 1,
+        "fail": 1,
+        "info": 0,
+        "earned": 4.5,
+        "total": 7,
+        "score": 64
+      },
+      "H9": {
+        "id": "H9",
+        "name": "Help Users Recognize, Diagnose, and Recover from Errors",
+        "pass": 2,
+        "warn": 1,
+        "fail": 0,
+        "info": 0,
+        "earned": 4.5,
+        "total": 5,
+        "score": 90
+      },
+      "H10": {
+        "id": "H10",
+        "name": "Help and Documentation",
+        "pass": 0,
+        "warn": 0,
+        "fail": 1,
+        "info": 0,
+        "earned": 0,
+        "total": 1,
+        "score": 0
+      }
+    }
+  }
+}

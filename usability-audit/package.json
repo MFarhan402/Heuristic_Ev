@@ -1,0 +1,12 @@
+{
+  "name": "usability-audit",
+  "version": "1.0.0",
+  "description": "Automated Nielsen 10 Usability Heuristics Playwright audit tool",
+  "type": "module",
+  "scripts": {
+    "audit": "node usability-audit.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

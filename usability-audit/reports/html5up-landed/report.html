@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usability Audit Report — html5up-landed</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; padding: 32px; background: #f8fafc; color: #0f172a; line-height: 1.5; }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; background: #fff; padding: 24px; border-radius: 12px; border: 1px solid #e2e8f0; margin-bottom: 24px; }
+    .score-box { text-align: right; }
+    .score-num { font-size: 2.2rem; font-weight: 800; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; margin-bottom: 24px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 600; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+    .shot { margin: 0; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #fff; }
+    .shot img { width: 100%; height: 180px; object-fit: cover; display: block; }
+    .shot figcaption { padding: 8px 10px; font-size: 0.82rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div>
+        <h1 style="margin:0 0 4px">Usability Audit: html5up-landed</h1>
+        <div style="color:#475569">Generated 2026-12-01T13:04:46.255Z · Viewports: 1356×690 (Desktop), 390×844 (Mobile)</div>
+      </div>
+      <div class="score-box">
+        <div class="score-num">45 / 100</div>
+        <div><strong>Poor</strong> · 9 pass / 4 warn / 10 fail</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Per-Heuristic Scores (H1–H10)</h2>
+      <table>
+        <thead><tr><th>Heuristic</th><th>Score</th><th>Pass</th><th>Warn</th><th>Fail</th><th>Info</th></tr></thead>
+        <tbody><tr>
+        <td><strong>H1</strong> — Visibility of System Status</td>
+        <td><strong>17</strong>/100</td>
+        <td>0</td><td>1</td><td>1</td><td>1</td>
+      </tr>
+<tr>
+        <td><strong>H2</strong> — Match Between System and the Real World</td>
+        <td><strong>0</strong>/100</td>
+        <td>0</td><td>0</td><td>2</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H3</strong> — User Control and Freedom</td>
+        <td><strong>100</strong>/100</td>
+        <td>2</td><td>0</td><td>0</td><td>1</td>
+      </tr>
+<tr>
+        <td><strong>H4</strong> — Consistency and Standards</td>
+        <td><strong>10</strong>/100</td>
+        <td>0</td><td>1</td><td>2</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H5</strong> — Error Prevention</td>
+        <td><strong>33</strong>/100</td>
+        <td>1</td><td>0</td><td>1</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H6</strong> — Recognition Rather Than Recall</td>
+        <td><strong>0</strong>/100</td>
+        <td>0</td><td>0</td><td>1</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H7</strong> — Flexibility and Efficiency of Use</td>
+        <td><strong>38</strong>/100</td>
+        <td>1</td><td>1</td><td>1</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H8</strong> — Aesthetic and Minimalist Design</td>
+        <td><strong>71</strong>/100</td>
+        <td>3</td><td>0</td><td>1</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H9</strong> — Help Users Recognize, Diagnose, and Recover from Errors</td>
+        <td><strong>90</strong>/100</td>
+        <td>2</td><td>1</td><td>0</td><td>0</td>
+      </tr>
+<tr>
+        <td><strong>H10</strong> — Help and Documentation</td>
+        <td><strong>0</strong>/100</td>
+        <td>0</td><td>0</td><td>1</td><td>0</td>
+      </tr></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Findings</h2>
+      <table>
+        <thead><tr><th>Heuristic</th><th>Check</th><th>Status</th><th>Evidence</th><th>Recommendation</th></tr></thead>
+        <tbody><tr>
+        <td>H1: Visibility of System Status</td>
+        <td><code>H1-aria-live</code><br>Live status announcements (aria-live / role=&quot;status&quot;)</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Found 0 aria-live/status/alert regions on index.html (hasCarousel=false).</td>
+        <td>Add an aria-live=&quot;polite&quot; status region to announce slide changes, async actions, or form feedback to assistive technology.</td>
+      </tr>
+<tr>
+        <td>H1: Visibility of System Status</td>
+        <td><code>H1-slide-indicator</code><br>Slide position indicator</td>
+        <td><span class="badge" style="color:#1e40af;background:#dbeafe">INFO</span><br><small>minor</small></td>
+        <td>No multi-slide carousel detected on index.html.</td>
+        <td>N/A for non-slideshow pages.</td>
+      </tr>
+<tr>
+        <td>H1: Visibility of System Status</td>
+        <td><code>H1-aria-current</code><br>Current location marked with aria-current</td>
+        <td><span class="badge" style="color:#92400e;background:#fef3c7">WARN</span><br><small>minor</small></td>
+        <td>Found 0 [aria-current] attribute(s); CSS .active nav items: 0.</td>
+        <td>Set aria-current=&quot;page&quot; on active navigation links and aria-current=&quot;true&quot; on the active slide indicator.</td>
+      </tr>
+<tr>
+        <td>H2: Match Between System and the Real World</td>
+        <td><code>H2-html-lang</code><br>Valid &lt;html lang&gt; attribute on all pages</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Missing &lt;html lang&gt; on: elements.html, index.html, left-sidebar.html, no-sidebar.html, right-sidebar.html.</td>
+        <td>Add lang=&quot;en&quot; (or the appropriate BCP-47 language tag) to the &lt;html&gt; element of every HTML page.</td>
+      </tr>
+<tr>
+        <td>H2: Match Between System and the Real World</td>
+        <td><code>H2-plain-language</code><br>Plain-language labels, real copy, and descriptive titles</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Lorem/placeholder copy: true; symbol-only unlabeled controls: 0; generic/empty titles: none.</td>
+        <td>Replace placeholder Latin copy with domain text, give every page a descriptive &lt;title&gt;, and clarify symbol-only controls.</td>
+      </tr>
+<tr>
+        <td>H3: User Control and Freedom</td>
+        <td><code>H3-esc-close</code><br>Escape key dismisses opened menus / modals</td>
+        <td><span class="badge" style="color:#1e40af;background:#dbeafe">INFO</span><br><small>minor</small></td>
+        <td>No interactive drawer or modal trigger detected at tested viewports.</td>
+        <td>Ensure any future overlays support Escape key dismissal.</td>
+      </tr>
+<tr>
+        <td>H3: User Control and Freedom</td>
+        <td><code>H3-meta-refresh</code><br>No forced &lt;meta http-equiv=&quot;refresh&quot;&gt; auto-redirects</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>critical</small></td>
+        <td>Zero pages contain &lt;meta http-equiv=&quot;refresh&quot;&gt;.</td>
+        <td>Remove &lt;meta http-equiv=&quot;refresh&quot;&gt; immediate redirects or replace with user-initiated links and clear context.</td>
+      </tr>
+<tr>
+        <td>H3: User Control and Freedom</td>
+        <td><code>H3-prev-back</code><br>Previous / Back navigation on multi-page flows</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>HTML pages in template: elements.html, index.html, left-sidebar.html, no-sidebar.html, right-sidebar.html.</td>
+        <td>Ensure all subpages keep clear navigation links back to the home page.</td>
+      </tr>
+<tr>
+        <td>H4: Consistency and Standards</td>
+        <td><code>H4-color-contrast</code><br>WCAG AA color contrast (&gt;= 4.5:1 normal, &gt;= 3.0:1 large)</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>2 low-contrast element(s), e.g. &lt;a&gt; &quot;Sign Up&quot; (3.8:1 &lt; 4.5:1, rgb(255,255,255) on rgb(228,76,101)); &lt;p&gt; &quot;Ante metus praesent faucibus ante i&quot; (3.8:1 &lt; 4.5:1, rgb(255,255,255) on rgb(228,76,101)).</td>
+        <td>Darken light foreground text or increase background contrast so normal text reaches &gt;= 4.5:1 and large text &gt;= 3.0:1.</td>
+      </tr>
+<tr>
+        <td>H4: Consistency and Standards</td>
+        <td><code>H4-dead-links</code><br>No dead href=&quot;#&quot; / empty links or broken anchors</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Found 11 dead href=&quot;#&quot;/&quot;#!&quot; link(s) out of 19 visible links (e.g. &quot;Layouts&quot;, &quot;Sign Up&quot;, &quot;Learn More&quot;, &quot;Learn More&quot;, &quot;Magna sed feugiat&quot;) and 0 broken #anchor(s).</td>
+        <td>Replace placeholder href=&quot;#&quot;/&quot;#!&quot; links with real routes/sections or semantic &lt;button&gt; elements if they trigger in-page actions.</td>
+      </tr>
+<tr>
+        <td>H4: Consistency and Standards</td>
+        <td><code>H4-link-vs-button</code><br>Consistent link (&lt;a&gt;) vs action button (&lt;button&gt;) semantics</td>
+        <td><span class="badge" style="color:#92400e;background:#fef3c7">WARN</span><br><small>minor</small></td>
+        <td>4 mismatch(es): &lt;a href=&quot;#&quot;&gt; styled/acting as button (&quot;Sign Up&quot;); &lt;a href=&quot;#&quot;&gt; styled/acting as button (&quot;Learn More&quot;); &lt;a href=&quot;#&quot;&gt; styled/acting as button (&quot;Learn More&quot;); &lt;a href=&quot;#&quot;&gt; styled/acting as button (&quot;Magna sed feugiat&quot;).</td>
+        <td>Use native &lt;button type=&quot;button&quot;&gt; for UI controls (carousel dots, zoom pips, toggles, FAQ triggers) and &lt;a&gt; only for navigation.</td>
+      </tr>
+<tr>
+        <td>H5: Error Prevention</td>
+        <td><code>H5-duplicate-menu</code><br>No duplicate or vague entries in visible navigation menus</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>Desktop visible nav items: 4; duplicates: none; vague labels: none.</td>
+        <td>Keep visible menu labels unique, concise, and descriptive of their destination.</td>
+      </tr>
+<tr>
+        <td>H5: Error Prevention</td>
+        <td><code>H5-form-inputs</code><br>Form inputs use semantic types, labels, and required constraints</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Visible form fields: 2; required present: false; issues: Field &lt;input name=&quot;email&quot;&gt; has no associated &lt;label&gt; or aria-label.</td>
+        <td>Associate every form input with a &lt;label&gt;, use specific types (email, tel), and mark mandatory fields with required.</td>
+      </tr>
+<tr>
+        <td>H6: Recognition Rather Than Recall</td>
+        <td><code>H6-control-labels</code><br>Every visible interactive control has visible text or aria-label</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>7 unlabeled control(s): &lt;a.icon.brands.alt.fa-twitter&gt;, &lt;a.icon.brands.alt.fa-facebook-f&gt;, &lt;a.icon.brands.alt.fa-linkedin-in&gt;, &lt;a.icon.brands.alt.fa-instagram&gt;, &lt;a.icon.brands.alt.fa-github&gt;, &lt;a.icon.solid.alt.fa-envelope&gt;.</td>
+        <td>Add visible text or descriptive aria-label attributes (e.g. &quot;Go to slide 1&quot;, &quot;Zoom level 3&quot;) to all icon-only controls and indicators.</td>
+      </tr>
+<tr>
+        <td>H7: Flexibility and Efficiency of Use</td>
+        <td><code>H7-keyboard-shortcuts</code><br>Keyboard navigation &amp; visible focus indicator</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>Tab focus tested: true; visible focus outline/ring: true; mobile overflow: false.</td>
+        <td>Preserve clear :focus-visible styles and keyboard shortcuts where appropriate.</td>
+      </tr>
+<tr>
+        <td>H7: Flexibility and Efficiency of Use</td>
+        <td><code>H7-skip-links</code><br>Skip-to-content link for keyboard efficiency</td>
+        <td><span class="badge" style="color:#92400e;background:#fef3c7">WARN</span><br><small>minor</small></td>
+        <td>Skip link detected near top of DOM: false.</td>
+        <td>Add a visually hidden &quot;Skip to main content&quot; link as the first focusable element in &lt;body&gt;.</td>
+      </tr>
+<tr>
+        <td>H7: Flexibility and Efficiency of Use</td>
+        <td><code>H7-touch-targets</code><br>Mobile touch targets &gt;= 44x44px</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>8 undersized target(s) on 390x844: &quot;icon brands alt fa-twitter&quot; (26x15px), &quot;icon brands alt fa-facebook-f&quot; (16x15px), &quot;icon brands alt fa-linkedin-in&quot; (22x15px), &quot;icon brands alt fa-instagram&quot; (22x15px), &quot;icon brands alt fa-github&quot; (25x15px).</td>
+        <td>Increase hit area / padding of mobile buttons, dots, and nav links to at least 44x44px.</td>
+      </tr>
+<tr>
+        <td>H8: Aesthetic and Minimalist Design</td>
+        <td><code>H8-heading-hierarchy</code><br>Clean heading hierarchy (single H1, no skipped levels)</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>H1 count=1, emptyHeadings=0, skippedLevels=none.</td>
+        <td>Use exactly one &lt;h1&gt; per page and nest headings sequentially (h1 -&gt; h2 -&gt; h3) without skipping levels.</td>
+      </tr>
+<tr>
+        <td>H8: Aesthetic and Minimalist Design</td>
+        <td><code>H8-text-density</code><br>Balanced visible text density</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>Visible word count on index.html: 353 words; longest paragraph: 41 words.</td>
+        <td>Keep copy scannable with concise paragraphs (&lt; 80 words) and clear visual hierarchy.</td>
+      </tr>
+<tr>
+        <td>H8: Aesthetic and Minimalist Design</td>
+        <td><code>H8-broken-images</code><br>All visible images load cleanly (no broken images)</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>critical</small></td>
+        <td>All 4 &lt;img&gt; element(s) loaded cleanly (naturalWidth &gt; 0).</td>
+        <td>Fix broken image paths or bundle local fallback assets instead of unreliable external URLs.</td>
+      </tr>
+<tr>
+        <td>H8: Aesthetic and Minimalist Design</td>
+        <td><code>H8-missing-alt</code><br>Descriptive alt attributes on images</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>major</small></td>
+        <td>Total images: 4; missing alt: 0; generic/empty content alt: 1 (images/pic01.jpg (empty alt=&quot;&quot; on large 312x312 image)).</td>
+        <td>Provide concise, meaningful alt text describing each content image (use alt=&quot;&quot; only for purely decorative images).</td>
+      </tr>
+<tr>
+        <td>H9: Help Users Recognize, Diagnose, and Recover from Errors</td>
+        <td><code>H9-console-errors</code><br>Zero runtime console or uncaught page errors</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>critical</small></td>
+        <td>0 console.error messages and 0 uncaught pageerror exceptions across desktop and mobile.</td>
+        <td>Resolve all JavaScript runtime errors and console warnings before deployment.</td>
+      </tr>
+<tr>
+        <td>H9: Help Users Recognize, Diagnose, and Recover from Errors</td>
+        <td><code>H9-failed-requests</code><br>Zero failed network / asset requests</td>
+        <td><span class="badge" style="color:#166534;background:#dcfce7">PASS</span><br><small>minor</small></td>
+        <td>Local failed/4xx-5xx requests: 0; external CDN failed requests: 0.</td>
+        <td>Ensure every local asset returns HTTP 200 and external dependencies degrade gracefully.</td>
+      </tr>
+<tr>
+        <td>H9: Help Users Recognize, Diagnose, and Recover from Errors</td>
+        <td><code>H9-helpful-messages</code><br>Helpful error recovery and actionable states</td>
+        <td><span class="badge" style="color:#92400e;background:#fef3c7">WARN</span><br><small>minor</small></td>
+        <td>Form fields: 2; validation/label issues: 1.</td>
+        <td>Provide clear inline validation messages on forms and ensure interactive buttons either perform an action or display helpful status.</td>
+      </tr>
+<tr>
+        <td>H10: Help and Documentation</td>
+        <td><code>H10-help-hints</code><br>Visible help / FAQ / documentation or shortcut hints</td>
+        <td><span class="badge" style="color:#991b1b;background:#fee2e2">FAIL</span><br><small>minor</small></td>
+        <td>Help/FAQ section: false; working help links: 0 (total help-labeled links: 0); keyboard/gesture hints visible: false.</td>
+        <td>Provide working Help/FAQ/Documentation destinations and subtle keyboard/navigation hints (e.g. &quot;Use Arrow keys or swipe&quot;) near interactive widgets.</td>
+      </tr></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Screenshots</h2>
+      <div class="shots"><figure class="shot">
+        <a href="screenshots/desktop-elements-html.png" target="_blank"><img src="screenshots/desktop-elements-html.png" alt="desktop-elements-html.png" loading="lazy"></a>
+        <figcaption>desktop-elements-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/desktop-index-html.png" target="_blank"><img src="screenshots/desktop-index-html.png" alt="desktop-index-html.png" loading="lazy"></a>
+        <figcaption>desktop-index-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/desktop-left-sidebar-html.png" target="_blank"><img src="screenshots/desktop-left-sidebar-html.png" alt="desktop-left-sidebar-html.png" loading="lazy"></a>
+        <figcaption>desktop-left-sidebar-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/desktop-no-sidebar-html.png" target="_blank"><img src="screenshots/desktop-no-sidebar-html.png" alt="desktop-no-sidebar-html.png" loading="lazy"></a>
+        <figcaption>desktop-no-sidebar-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/desktop-right-sidebar-html.png" target="_blank"><img src="screenshots/desktop-right-sidebar-html.png" alt="desktop-right-sidebar-html.png" loading="lazy"></a>
+        <figcaption>desktop-right-sidebar-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/mobile-elements-html.png" target="_blank"><img src="screenshots/mobile-elements-html.png" alt="mobile-elements-html.png" loading="lazy"></a>
+        <figcaption>mobile-elements-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/mobile-index-html.png" target="_blank"><img src="screenshots/mobile-index-html.png" alt="mobile-index-html.png" loading="lazy"></a>
+        <figcaption>mobile-index-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/mobile-left-sidebar-html.png" target="_blank"><img src="screenshots/mobile-left-sidebar-html.png" alt="mobile-left-sidebar-html.png" loading="lazy"></a>
+        <figcaption>mobile-left-sidebar-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/mobile-no-sidebar-html.png" target="_blank"><img src="screenshots/mobile-no-sidebar-html.png" alt="mobile-no-sidebar-html.png" loading="lazy"></a>
+        <figcaption>mobile-no-sidebar-html.png</figcaption>
+      </figure>
+<figure class="shot">
+        <a href="screenshots/mobile-right-sidebar-html.png" target="_blank"><img src="screenshots/mobile-right-sidebar-html.png" alt="mobile-right-sidebar-html.png" loading="lazy"></a>
+        <figcaption>mobile-right-sidebar-html.png</figcaption>
+      </figure></div>
+    </div>
+
+    <div class="card">
+      <h2>Limitations</h2>
+      <p>Automated DOM and interaction checks cannot evaluate content quality, brand voice, or real user task completion. Manual expert review and user testing remain necessary.</p>
+    </div>
+  </div>
+</body>
+</html>

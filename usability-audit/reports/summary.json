@@ -1,0 +1,122 @@
+[
+  {
+    "template": "html5up-editorial",
+    "score": 41,
+    "label": "Poor",
+    "counts": {
+      "pass": 8,
+      "warn": 5,
+      "fail": 11,
+      "info": 1
+    },
+    "perHeuristic": {
+      "H1": 17,
+      "H2": 0,
+      "H3": 67,
+      "H4": 10,
+      "H5": 33,
+      "H6": 0,
+      "H7": 25,
+      "H8": 71,
+      "H9": 90,
+      "H10": 0
+    },
+    "reportDir": "reports/html5up-editorial"
+  },
+  {
+    "template": "html5up-landed",
+    "score": 45,
+    "label": "Poor",
+    "counts": {
+      "pass": 9,
+      "warn": 4,
+      "fail": 10,
+      "info": 2
+    },
+    "perHeuristic": {
+      "H1": 17,
+      "H2": 0,
+      "H3": 100,
+      "H4": 10,
+      "H5": 33,
+      "H6": 0,
+      "H7": 38,
+      "H8": 71,
+      "H9": 90,
+      "H10": 0
+    },
+    "reportDir": "reports/html5up-landed"
+  },
+  {
+    "template": "html5up-lens",
+    "score": 48,
+    "label": "Poor",
+    "counts": {
+      "pass": 8,
+      "warn": 4,
+      "fail": 8,
+      "info": 5
+    },
+    "perHeuristic": {
+      "H1": 50,
+      "H2": 0,
+      "H3": 100,
+      "H4": 20,
+      "H5": 100,
+      "H6": 0,
+      "H7": 25,
+      "H8": 71,
+      "H9": 90,
+      "H10": 0
+    },
+    "reportDir": "reports/html5up-lens"
+  },
+  {
+    "template": "html5up-minimaxing",
+    "score": 49,
+    "label": "Poor",
+    "counts": {
+      "pass": 8,
+      "warn": 5,
+      "fail": 8,
+      "info": 4
+    },
+    "perHeuristic": {
+      "H1": 50,
+      "H2": 0,
+      "H3": 100,
+      "H4": 10,
+      "H5": 100,
+      "H6": 0,
+      "H7": 38,
+      "H8": 64,
+      "H9": 90,
+      "H10": 0
+    },
+    "reportDir": "reports/html5up-minimaxing"
+  },
+  {
+    "template": "html5up-paradigm-shift",
+    "score": 35,
+    "label": "Poor",
+    "counts": {
+      "pass": 7,
+      "warn": 4,
+      "fail": 11,
+      "info": 3
+    },
+    "perHeuristic": {
+      "H1": 17,
+      "H2": 0,
+      "H3": 100,
+      "H4": 10,
+      "H5": 33,
+      "H6": 0,
+      "H7": 38,
+      "H8": 29,
+      "H9": 90,
+      "H10": 0
+    },
+    "reportDir": "reports/html5up-paradigm-shift"
+  }
+]
